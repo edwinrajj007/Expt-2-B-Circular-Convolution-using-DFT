@@ -4,8 +4,8 @@ To perform and verify circular convolution operation of two given sequences usin
 ## APPARATUS REQUIRED
 PC installed with SCILAB
 ## PROGRAM:
-## CIRCULAR CONVOLUTION
-clc; clear;
+ CIRCULAR CONVOLUTION
+ clc; clear;
 x=[1 1 1 1];
 n1=0:1:length(x)-1;
 subplot(3,1,1);
@@ -50,10 +50,11 @@ ylabel('amplitude');
 title('circular convolution');
 
 
+
 ### CALCULATIONS:
 
-<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/565f564d-c535-4b59-a117-7f4bcafe164d" />
 
+<img width="905" height="1491" alt="WhatsApp Image 2026-12-09 at 10 41 54 PM" src="https://github.com/user-attachments/assets/bdbe9c5e-fe92-4c79-9bec-2762dfcb6476" />
 
 
 
